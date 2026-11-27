@@ -1,4 +1,4 @@
-# 01 Inventory Api
+# Inventory Api
 
 Inventory CRUD API with product categories, stock adjustments, low-stock reporting and validation.
 
