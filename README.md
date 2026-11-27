@@ -6,7 +6,7 @@ Inventory CRUD API with product categories, stock adjustments, low-stock reporti
 1. Install Node.js 20+ and MySQL 8+.
 2. Create a database:
    ```sql
-   CREATE DATABASE 01_inventory_api;
+   CREATE DATABASE inventory_api;
    ```
 3. Import `schema.sql` into that database.
 4. Copy `.env.example` to `.env` and update your MySQL password.
